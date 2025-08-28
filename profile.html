@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sbongakonke Sithole — Software Developer</title>
+    <style>
+      :root {
+        --primary: #0ea5e9;
+        --secondary: #0284c7;
+        --bg: #f0f9ff;
+        --text: #0f172a;
+        --muted: #475569;
+        --card: #ffffff;
+        --radius: 16px;
+        --shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      header {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: white;
+        padding: 50px 20px;
+        text-align: center;
+      }
+      header h1 {
+        font-size: 2.6rem;
+        margin-bottom: 6px;
+      }
+      header p {
+        font-size: 1.1rem;
+        opacity: 0.95;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 30px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 28px;
+      }
+      .card {
+        background: var(--card);
+        border-radius: var(--radius);
+        padding: 22px;
+        box-shadow: var(--shadow);
+      }
+
+      /* Sidebar */
+      .profile-pic {
+        width: 100%;
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+      .profile-pic img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .sidebar h2 {
+        margin-top: 18px;
+        font-size: 1.5rem;
+      }
+      .sidebar p {
+        color: var(--muted);
+        margin: 4px 0 16px;
+      }
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .skill {
+        background: var(--primary);
+        color: white;
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 0.85rem;
+      }
+
+      /* Main */
+      .section {
+        margin-bottom: 26px;
+      }
+      .section h3 {
+        font-size: 1.4rem;
+        margin-bottom: 12px;
+        color: var(--secondary);
+      }
+      .section p {
+        margin-bottom: 12px;
+      }
+
+      .timeline {
+        border-left: 3px solid var(--primary);
+        padding-left: 16px;
+        margin-top: 12px;
+      }
+      .timeline-item {
+        margin-bottom: 14px;
+      }
+      .timeline-item h4 {
+        margin-bottom: 4px;
+        color: var(--primary);
+      }
+      .timeline-item span {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .project {
+        padding: 16px;
+        border: 1px solid #e2e8f0;
+        border-radius: var(--radius);
+        background: #fdfdfd;
+        transition: 0.2s;
+      }
+      .project:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+      }
+      .project h4 {
+        margin-bottom: 6px;
+        font-size: 1.1rem;
+      }
+      .project p {
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .contact-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 12px;
+      }
+      .contact-links a {
+        background: var(--secondary);
+        color: white;
+        text-decoration: none;
+        padding: 9px 16px;
+        border-radius: 8px;
+        transition: 0.2s;
+      }
+      .contact-links a:hover {
+        background: var(--primary);
+      }
+
+      @media (max-width: 860px) {
+        .container {
+          grid-template-columns: 1fr;
+        }
+        .projects {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Sbongakonke Sithole</h1>
+      <p>
+        Aspiring Backend Developer · Educator · Builder of Digital Solutions
+      </p>
+    </header>
+
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="profile-pic">
+          <img
+            src="https://via.placeholder.com/300x300.png?text=Your+Photo"
+            alt="Profile Photo"
+          />
+        </div>
+        <h2>About Me</h2>
+        <p>Durban, South Africa</p>
+        <p>
+          I’m passionate about creating scalable backend systems, solving
+          business challenges through tech, and mentoring others as a registered
+          educator. I bridge the gap between education and real-world software
+          engineering.
+        </p>
+        <div class="skills">
+          <div class="skill">Microsoft Office</div>
+          <div class="skill">Software Dev (ASP.NET)</div>
+          <div class="skill">Web Design</div>
+          <div class="skill">Communication Skill</div>
+          <div class="skill">C#</div>
+          <div class="skill">Supply Chain Management</div>
+          <div class="skill">Time Management</div>
+          <div class="skill">Waterfall Methodology</div>
+          <div class="skill">Ability to Multitask</div>
+          <div class="skill">Project Management</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">BackEndless</div>
+          <div class="skill">Blazor</div>
+          <div class="skill">Reliable</div>
+          <div class="skill">Network Administration</div>
+          <div class="skill">Operations</div>
+          <div class="skill">Mobile Dev (Flutter)</div>
+          <div class="skill">Software Development Lifecycle</div>
+          <div class="skill">Fast Learner</div>
+          <div class="skill">Dart</div>
+          <div class="skill">Graphic Design</div>
+          <div class="skill">Report Generation</div>
+          <div class="skill">Agile Methodology</div>
+          <div class="skill">SQL</div>
+          <div class="skill">Firebase</div>
+        </div>
+      </aside>
+
+      <!-- Main -->
+      <main>
+        <div class="card section">
+          <h3>Professional Summary</h3>
+          <p>
+            I am an aspiring backend developer with experience in multi-tenant
+            invoicing systems, payment gateway integration (Paystack, Stripe),
+            and bank reconciliation workflows. My background as a SACE
+            registered educator adds a unique perspective to teaching,
+            mentoring, and building user-friendly applications. I aim to combine
+            technical expertise with clear communication and problem-solving
+            skills.
+          </p>
+        </div>
+
+        <div class="card section">
+          <h3>Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4>Venturebridge — Intern Developer</h4>
+              <span>Nov 2020 - Present</span>
+              <p>
+                Built an recruitement system for HR at venturebridge which is
+                also a multi-tenant system, that can be used by Venture Founders
+                Companies when they want to recruit.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h4>Freelance Projects</h4>
+              <span>Jan 2023 – Present</span>
+              <p>
+                Developed multiple projects such as invoicing platforms,
+                Fundanathi Matric Upgrade systems, and travel booking websites.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h4>Student Educator</h4>
+              <span>April 2024 – July 2024</span>
+              <p>
+                Registered SACE educator teaching Computer Applications
+                Technology, Mathematics, and Technology while mentoring students
+                in programming basics.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card section">
+          <h3>Projects</h3>
+          <div class="projects">
+            <div class="project">
+              <h4>InvoVerse</h4>
+              <p>
+                Multi-tenant invoicing platform with subscriptions, bank
+                reconciliation, and analytics. Built in ASP.NET Core MVC and SQL
+                Server.
+              </p>
+            </div>
+            <div class="project">
+              <h4>Digital Coupon</h4>
+              <p>
+                Cross-platform system for prepaid, reward, and promo coupons.
+                Mobile app in Flutter, backend in SQL using API with payment
+                integrations.
+              </p>
+            </div>
+            <div class="project">
+              <h4>Fundanathi Matric Upgrade</h4>
+              <p>
+                Custom-built school management system with responsive UI,
+                Application tracking ,Online tests and marks capturing.
+              </p>
+            </div>
+            <div class="project">
+              <h4>Zoer Travel</h4>
+              <p>
+                Custom-built travel booking system with responsive UI, package
+                management, and admin dashboard.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card section">
+          <h3>Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4>Diploma in Information Technology</h4>
+              <span>Central University of Technology</span>
+              <p>
+                Majored in software developemt,networking and database
+                administration.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h4>Postgraduate Certificate in Education</h4>
+              <span>Central University of Technology</span>
+              <p>Majored in Computer Applications Technology and Technology.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card section">
+          <h3>Contact</h3>
+          <p>Interested in working together? Let’s connect:</p>
+          <div class="contact-links">
+            <a href="mailto:sibongakonke@example.com">Email</a>
+            <a href="https://github.com/sbongo" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/sbongo" target="_blank"
+              >LinkedIn</a
+            >
+            <a href="#">Download CV</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
